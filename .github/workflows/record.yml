@@ -1,0 +1,26 @@
+name: Save TTC alerts
+on:
+  schedule:
+    - cron: "3-59/10 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: record
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 test.py
+      - run: python3 record.py
+      - name: Save what changed
+        run: |
+          git add data
+          git diff --cached --quiet && exit 0
+          git config user.name "GLINNT"
+          git config user.email "118172609+GLINNT@users.noreply.github.com"
+          git commit -qm "Save alerts"
+          git pull -q --rebase
+          git push -q
