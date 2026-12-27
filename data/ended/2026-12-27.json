@@ -32,5 +32,23 @@
   "url": "",
   "first_seen": 1798350388,
   "last_seen": 1798350388
+ },
+ {
+  "id": "83175",
+  "start": 1798375468,
+  "end": 0,
+  "routes": [
+   "37"
+  ],
+  "stops": [
+   "9170"
+  ],
+  "cause": "ACCIDENT",
+  "effect": "NO_SERVICE",
+  "title": "37 Islington: Buses are not stopping near Steeles Ave West Loop at Islington Ave due to a blocked road.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798375681,
+  "last_seen": 1798375681
  }
 ]
