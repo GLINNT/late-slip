@@ -1,0 +1,36 @@
+[
+ {
+  "id": "83172",
+  "start": 1798348278,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13733",
+   "13734"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Victoria Park: Elevator 14D2L out of service between concourse and Line 2 westbound platform due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798350388,
+  "last_seen": 1798350388
+ },
+ {
+  "id": "83160",
+  "start": 1798335925,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13817",
+   "13818"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "St Andrew: Escalator 6Y2E out of service from concourse to Line 1 platform while we perform maintenance.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798350388,
+  "last_seen": 1798350388
+ }
+]
