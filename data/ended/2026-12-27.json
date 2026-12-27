@@ -50,5 +50,22 @@
   "url": "",
   "first_seen": 1798375681,
   "last_seen": 1798375681
+ },
+ {
+  "id": "83159",
+  "start": 1798335534,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13829",
+   "13830"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "St Clair West: Escalator 3S10E out of service from south concourse to Line 1 Vaughan platform while we perform maintenance.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798350388,
+  "last_seen": 1798395755
  }
 ]
