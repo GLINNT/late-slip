@@ -1,49 +1,6 @@
 {
- "checked": 1798330138,
+ "checked": 1798350388,
  "alerts": {
-  "83149@1798311818": {
-   "id": "83149",
-   "start": 1798311818,
-   "end": 0,
-   "routes": [
-    "935"
-   ],
-   "stops": [
-    "16886",
-    "3899",
-    "3920"
-   ],
-   "cause": "ACCIDENT",
-   "effect": "DETOUR",
-   "title": "935 Jane Express: Detour northbound via Sheppard Ave E, Arleta and Grandravine Dr due to a blocked road.",
-   "text": "",
-   "url": "",
-   "first_seen": 1798330138,
-   "last_seen": 1798330138
-  },
-  "83148@1798311817": {
-   "id": "83148",
-   "start": 1798311817,
-   "end": 0,
-   "routes": [
-    "35"
-   ],
-   "stops": [
-    "16886",
-    "3875",
-    "3899",
-    "3919",
-    "3920",
-    "3924"
-   ],
-   "cause": "ACCIDENT",
-   "effect": "DETOUR",
-   "title": "35 Jane: Detour northbound via Sheppard Ave E, Arleta and Grandravine Dr due to a blocked road.",
-   "text": "",
-   "url": "",
-   "first_seen": 1798330138,
-   "last_seen": 1798330138
-  },
   "100@1773547200": {
    "id": "100",
    "start": 1773547200,
@@ -58,7 +15,7 @@
    "text": "The routing of the 88 South Leaside will be adjusted to accommodate the temporary full closure of Beth Nealson Drive for Ontario Line construction. \n \n88A South Leaside will be adjusted to operate between St Clair Station and Thorncliffe Park. \n \n88B South Leaside will be adjusted to operate between St Clair Station and Wicksteed Avenue via Laird Station. \n \nTo accommodate local travel, temporary service on the new 156 Millwood will begin, operating between Thorncliffe Park and Wicksteed Avenue via Laird Station. \n \nService on the 156 Millwood will operate every 25 to 30 minutes approximately between 5 a.m. and 7 p.m. on weekdays, 5:30 a.m. and 7 p.m. on Saturdays, and 7 a.m. and 7 p.m. on Sundays.",
    "url": "https://www.ttc.ca/service-advisories/Service-Changes/88-Route-change-due-to-Ontario-Line-construction",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   },
   "101@1776675600": {
    "id": "101",
@@ -74,7 +31,7 @@
    "text": "51A Leslie buses will divert northbound on Leslie Street, west on Sheppard Avenue East and west/south on Old Leslie Street, to Leslie Station. \n \nStops not served: northbound through North York General Hospital, west on Esther Shiner Boulevard and north on Old Leslie Street, to Leslie Station.",
    "url": "https://www.ttc.ca/service-advisories/Service-Changes/51-Temporary-route-change-due-to-bridge-work",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   },
   "102@1796212800": {
    "id": "102",
@@ -90,7 +47,7 @@
    "text": "160 Bathurst North buses will divert northbound via Bathurst Street, west on Centre Street, south on North Promenade to bus terminal, east on Promenade Circle, north on North Promenade, west on Centre Street and north on New Westminster Drive, to regular route. \n \nStops not served: East Promenade, Promenade Circle, Brownridge Drive, New Westminster Drive between Brownridge Drive and Centre Street.",
    "url": "https://www.ttc.ca/service-advisories/Service-Changes/160-Temporary-route-change-due-to-mall-construction",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   },
   "103@1798952400": {
    "id": "103",
@@ -106,7 +63,7 @@
    "text": "Service on the 78 St Andrews will be adjusted to operate to Bayview Station via Fifeshire Road and Bayview Avenue. Stops on Carluke Crescent will be serviced by both eastbound and westbound trips in all time periods.",
    "url": "https://www.ttc.ca/service-advisories/Service-Changes/78-Route-change-due-to-2024-Annual-Network-Plan",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   },
   "104@1798952400": {
    "id": "104",
@@ -122,7 +79,7 @@
    "text": "Service on the 94A Wellesley (Castle Frank Station-Ossington Station) will be improved and service on the 94B Wellesley (Castle Frank Station-Wellesley Station) will be suspended. This change will result in the temporary addition of 10-minute network service between Wellesley Station and Ossington Station. Service on 94A Wellesley will also be added during the early morning period on Sundays, servicing Castle Frank and Ossington stations via on-street stops on Parliament Street at Bloor Street East/ Howard Street South and Ossington Avenue at Bloor Street West respectively.",
    "url": "https://www.ttc.ca/service-advisories/Service-Changes/94-Temporary-service-change-due-to-service-network-improvement",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   },
   "105@1797742800": {
    "id": "105",
@@ -138,7 +95,7 @@
    "text": "Service on the 906 Airport-Humber College Express will be suspended in the early morning, early evening, and late evening periods on Saturdays, and the early evening and late evening periods on Sundays due to reduced seasonal demand.",
    "url": "https://www.ttc.ca/service-advisories/Service-Changes/906-Partial-service-suspension-due-to-reduced-seasonal-demand",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   },
   "106@1797829200": {
    "id": "106",
@@ -154,7 +111,7 @@
    "text": "Service on the 938 Highland Creek Express will be suspended on weekdays due to reduced seasonal demand. \n \nCustomers can continue to use alternative service on 38 Highland Creek during these times.",
    "url": "https://www.ttc.ca/service-advisories/Service-Changes/938-Service-suspended-due-to-reduced-seasonal-demand",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   },
   "107@1797829200": {
    "id": "107",
@@ -170,7 +127,7 @@
    "text": "Service on the 943 Kennedy Express will be suspended on weekdays due to reduced seasonal demand. \n \nCustomers can continue to use alternative service on 43 Kennedy during these times.",
    "url": "https://www.ttc.ca/service-advisories/Service-Changes/943-Service-suspended-due-to-reduced-seasonal-demand",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   },
   "108@1797829200": {
    "id": "108",
@@ -186,7 +143,7 @@
    "text": "Service on the 941 Keele Express will be suspended on weekdays due to reduced seasonal demand. \n \nCustomers can continue to use alternative service on 41 Keele during these times.",
    "url": "https://www.ttc.ca/service-advisories/Service-Changes/941-Service-suspended-due-to-reduced-seasonal-demand",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   },
   "109@1797742800": {
    "id": "109",
@@ -202,7 +159,7 @@
    "text": "Service on the 995 York Mills Express will be suspended in the early evening periods on weekdays and on weekends due to reduced seasonal demand. \n \nCustomers can continue to use alternative service on 38 Highland Creek, 78 Saint Andrews, 95 York Mills, 115 Silver Hills, 122 Graydon Hall, 133 Neilson, and/or 154 Curran Hall during these times.",
    "url": "https://www.ttc.ca/service-advisories/Service-Changes/995-Partial-service-suspension-due-to-reduced-seasonal-demand",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   },
   "110@1797829200": {
    "id": "110",
@@ -218,7 +175,7 @@
    "text": "Service on the 985 Sheppard East Express will be suspended on weekdays due to reduced seasonal demand. \n \nCustomers can continue to use alternative service on 85 Sheppard East, and/or 904 Don Mills-Kennedy Express during these times.",
    "url": "https://www.ttc.ca/service-advisories/Service-Changes/985-Service-suspended-due-to-reduced-seasonal-demand",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   },
   "111@1797829200": {
    "id": "111",
@@ -234,7 +191,7 @@
    "text": "Service on the 989 Weston Express will be suspended in the early morning time periods on weekdays due to reduced seasonal demand. \n \nCustomers can continue to use alternative service on 89 Weston during these times.",
    "url": "https://www.ttc.ca/service-advisories/Service-Changes/989-Partial-service-suspension-due-to-reduced-seasonal-demand",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   },
   "112@1797829200": {
    "id": "112",
@@ -250,7 +207,7 @@
    "text": "Service on the 944 Kipling South Express will be suspended on weekdays due to reduced seasonal demand. \n \nCustomers can continue to use alternative service on 44 Kipling South during these times.",
    "url": "https://www.ttc.ca/service-advisories/Service-Changes/944-Service-suspended-due-to-reduced-seasonal-demand",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   },
   "200@1795410000": {
    "id": "200",
@@ -269,47 +226,95 @@
    "text": "504/304 King streetcar service will be adjusted in all time periods as the City's watermain construction on King Street West, between Close Avenue and Dufferin Street, begins. With this change, 504/304 King streetcars will divert via Queen Street West between Roncesvalles Avenue and Shaw Street. \n \nAs of November 1, 504/304 King streetcar service has been operating as a single branch between Dundas West Station and Broadview Station.\n \n504C/304C King replacement bus service is operating between Sunnyside Loop (Roncesvalles Avenue) and Distillery Loop (Front Street East and Cherry Street) in all time periods.\n \n503 Kingston Rd replacement bus service has also been extended to Dufferin Gate Loop in all time periods for the duration of this construction.",
    "url": "https://www.ttc.ca/service-advisories/Service-Changes/503-504-304-508-Route-changes",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   },
-  "83151@1798319024": {
-   "id": "83151",
-   "start": 1798319024,
+  "83172@1798348278": {
+   "id": "83172",
+   "start": 1798348278,
    "end": 0,
    "routes": [],
    "stops": [
-    "13755",
-    "13756",
-    "13859",
-    "13860",
-    "13861",
-    "13862",
-    "13863",
-    "13864"
+    "13733",
+    "13734"
    ],
    "cause": "",
    "effect": "ACCESSIBILITY_ISSUE",
-   "title": "Bloor-Yonge: Escalator 3D5E out of service from Line 1 Finch platform to Line 2 platform while we perform maintenance.",
+   "title": "Victoria Park: Elevator 14D2L out of service between concourse and Line 2 westbound platform due to a technical problem.",
    "text": "",
    "url": "",
-   "first_seen": 1798330138,
-   "last_seen": 1798330138
+   "first_seen": 1798350388,
+   "last_seen": 1798350388
   },
-  "83150@1798316307": {
-   "id": "83150",
-   "start": 1798316307,
+  "83171@1798344633": {
+   "id": "83171",
+   "start": 1798344633,
+   "end": 1803790740,
+   "routes": [],
+   "stops": [
+    "13851",
+    "13852",
+    "13853",
+    "13854",
+    "14816"
+   ],
+   "cause": "",
+   "effect": "ACCESSIBILITY_ISSUE",
+   "title": "Spadina: Escalator 2B3E out of service from Line 2 Kipling platform to south concourse while we perform maintenance. Escalator is expected to be back in service February 27, 2027.",
+   "text": "",
+   "url": "",
+   "first_seen": 1798350388,
+   "last_seen": 1798350388
+  },
+  "83160@1798335925": {
+   "id": "83160",
+   "start": 1798335925,
    "end": 0,
    "routes": [],
    "stops": [
-    "14109",
-    "14949"
+    "13817",
+    "13818"
    ],
    "cause": "",
    "effect": "ACCESSIBILITY_ISSUE",
-   "title": "Don Mills: Elevator 61P6L out of service between Fairview Mall entrance and bus platform due to a technical problem.",
+   "title": "St Andrew: Escalator 6Y2E out of service from concourse to Line 1 platform while we perform maintenance.",
    "text": "",
    "url": "",
-   "first_seen": 1798330138,
-   "last_seen": 1798330138
+   "first_seen": 1798350388,
+   "last_seen": 1798350388
+  },
+  "83159@1798335534": {
+   "id": "83159",
+   "start": 1798335534,
+   "end": 0,
+   "routes": [],
+   "stops": [
+    "13829",
+    "13830"
+   ],
+   "cause": "",
+   "effect": "ACCESSIBILITY_ISSUE",
+   "title": "St Clair West: Escalator 3S10E out of service from south concourse to Line 1 Vaughan platform while we perform maintenance.",
+   "text": "",
+   "url": "",
+   "first_seen": 1798350388,
+   "last_seen": 1798350388
+  },
+  "83155@1798330954": {
+   "id": "83155",
+   "start": 1798330954,
+   "end": 0,
+   "routes": [],
+   "stops": [
+    "13813",
+    "13814"
+   ],
+   "cause": "",
+   "effect": "ACCESSIBILITY_ISSUE",
+   "title": "King: Escalator 8Y5E out of service from Line 1 Vaughan via Union platform to Yonge St at Melinda St (exit only) while we perform maintenance.",
+   "text": "",
+   "url": "",
+   "first_seen": 1798350388,
+   "last_seen": 1798350388
   },
   "83126@1798251614": {
    "id": "83126",
@@ -326,7 +331,7 @@
    "text": "",
    "url": "",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   },
   "83074@1798090662": {
    "id": "83074",
@@ -343,7 +348,7 @@
    "text": "",
    "url": "",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   },
   "83058@1798069191": {
    "id": "83058",
@@ -360,7 +365,7 @@
    "text": "",
    "url": "",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   },
   "82133@1796848637": {
    "id": "82133",
@@ -380,7 +385,7 @@
    "text": "",
    "url": "",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   },
   "81666@1796315472": {
    "id": "81666",
@@ -403,7 +408,7 @@
    "text": "",
    "url": "",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   },
   "80781@1793100600": {
    "id": "80781",
@@ -420,7 +425,7 @@
    "text": "",
    "url": "",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   },
   "80325@1791199800": {
    "id": "80325",
@@ -437,27 +442,7 @@
    "text": "",
    "url": "",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
-  },
-  "74136@1786514340": {
-   "id": "74136",
-   "start": 1786514340,
-   "end": 1803790740,
-   "routes": [],
-   "stops": [
-    "13851",
-    "13852",
-    "13853",
-    "13854",
-    "14816"
-   ],
-   "cause": "",
-   "effect": "ACCESSIBILITY_ISSUE",
-   "title": "Spadina: Escalator 2B3E out of service from Line 2 Kipling platform to south concourse while we perform maintenance. Escalator is expected to be back in service February 27, 2027.",
-   "text": "",
-   "url": "",
-   "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   },
   "71416@1753183800": {
    "id": "71416",
@@ -474,7 +459,7 @@
    "text": "",
    "url": "",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   },
   "71415@1670589000": {
    "id": "71415",
@@ -493,7 +478,7 @@
    "text": "",
    "url": "",
    "first_seen": 1798298402,
-   "last_seen": 1798330138
+   "last_seen": 1798350388
   }
  }
 }

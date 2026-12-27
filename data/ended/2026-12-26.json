@@ -49,5 +49,108 @@
   "url": "",
   "first_seen": 1798298402,
   "last_seen": 1798304912
+ },
+ {
+  "id": "83149",
+  "start": 1798311818,
+  "end": 0,
+  "routes": [
+   "935"
+  ],
+  "stops": [
+   "16886",
+   "3899",
+   "3920"
+  ],
+  "cause": "ACCIDENT",
+  "effect": "DETOUR",
+  "title": "935 Jane Express: Detour northbound via Sheppard Ave E, Arleta and Grandravine Dr due to a blocked road.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798330138,
+  "last_seen": 1798330138
+ },
+ {
+  "id": "83148",
+  "start": 1798311817,
+  "end": 0,
+  "routes": [
+   "35"
+  ],
+  "stops": [
+   "16886",
+   "3875",
+   "3899",
+   "3919",
+   "3920",
+   "3924"
+  ],
+  "cause": "ACCIDENT",
+  "effect": "DETOUR",
+  "title": "35 Jane: Detour northbound via Sheppard Ave E, Arleta and Grandravine Dr due to a blocked road.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798330138,
+  "last_seen": 1798330138
+ },
+ {
+  "id": "83151",
+  "start": 1798319024,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13755",
+   "13756",
+   "13859",
+   "13860",
+   "13861",
+   "13862",
+   "13863",
+   "13864"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Bloor-Yonge: Escalator 3D5E out of service from Line 1 Finch platform to Line 2 platform while we perform maintenance.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798330138,
+  "last_seen": 1798330138
+ },
+ {
+  "id": "83150",
+  "start": 1798316307,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "14109",
+   "14949"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Don Mills: Elevator 61P6L out of service between Fairview Mall entrance and bus platform due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798330138,
+  "last_seen": 1798330138
+ },
+ {
+  "id": "74136",
+  "start": 1786514340,
+  "end": 1803790740,
+  "routes": [],
+  "stops": [
+   "13851",
+   "13852",
+   "13853",
+   "13854",
+   "14816"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Spadina: Escalator 2B3E out of service from Line 2 Kipling platform to south concourse while we perform maintenance. Escalator is expected to be back in service February 27, 2027.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798298402,
+  "last_seen": 1798330138
  }
 ]
