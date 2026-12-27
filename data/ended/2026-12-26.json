@@ -1,0 +1,53 @@
+[
+ {
+  "id": "83135",
+  "start": 1798283733,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13813",
+   "13814"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "King: Escalator 8Y3E out of service from Line 1 Finch platform to north concourse due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798298402,
+  "last_seen": 1798304912
+ },
+ {
+  "id": "83134",
+  "start": 1798283733,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13813",
+   "13814"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "King: Escalator 8Y3E out of service from Line 1 Finch platform to north concourse due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798298402,
+  "last_seen": 1798304912
+ },
+ {
+  "id": "83133",
+  "start": 1798283682,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13813",
+   "13814"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "King: Escalator 8Y4E out of service from Line 1 Vaughan via Union platform to north concourse due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798298402,
+  "last_seen": 1798304912
+ }
+]
