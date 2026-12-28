@@ -104,5 +104,41 @@
   "url": "",
   "first_seen": 1798410910,
   "last_seen": 1798410910
+ },
+ {
+  "id": "83190",
+  "start": 1798413468,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13855",
+   "13856",
+   "13857",
+   "13858"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "St George: Escalator 1B2E out of service from Line 1 platform to St George St entrance due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798424689,
+  "last_seen": 1798424689
+ },
+ {
+  "id": "83155",
+  "start": 1798330954,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13813",
+   "13814"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "King: Escalator 8Y5E out of service from Line 1 Vaughan via Union platform to Yonge St at Melinda St (exit only) while we perform maintenance.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798350388,
+  "last_seen": 1798424689
  }
 ]
