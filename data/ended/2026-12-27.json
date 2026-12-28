@@ -67,5 +67,42 @@
   "url": "",
   "first_seen": 1798350388,
   "last_seen": 1798395755
+ },
+ {
+  "id": "83189",
+  "start": 1798407345,
+  "end": 0,
+  "routes": [
+   "109"
+  ],
+  "stops": [
+   "6236",
+   "6240"
+  ],
+  "cause": "ACCIDENT",
+  "effect": "DETOUR",
+  "title": "109 Ranee: Detour southbound via Baycrest Ave and Rajah St due to a watermain break.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798410910,
+  "last_seen": 1798410910
+ },
+ {
+  "id": "83188",
+  "start": 1798407292,
+  "end": 0,
+  "routes": [
+   "109"
+  ],
+  "stops": [
+   "6239"
+  ],
+  "cause": "ACCIDENT",
+  "effect": "DETOUR",
+  "title": "109 Ranee: Detour northbound via Rajah St and Sultana Ave due to a watermain break.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798410910,
+  "last_seen": 1798410910
  }
 ]
