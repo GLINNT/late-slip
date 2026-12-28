@@ -140,5 +140,22 @@
   "url": "",
   "first_seen": 1798350388,
   "last_seen": 1798424689
+ },
+ {
+  "id": "83180",
+  "start": 1798389623,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13771",
+   "13772"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Keele: Escalator 9B2E out of service from Keele St entrance to Line 2 Kennedy platform while we perform maintenance.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798395755,
+  "last_seen": 1798452606
  }
 ]

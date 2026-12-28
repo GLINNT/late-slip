@@ -1,0 +1,166 @@
+[
+ {
+  "id": "83220",
+  "start": 1798452343,
+  "end": 0,
+  "routes": [
+   "2"
+  ],
+  "stops": [
+   "13749",
+   "13750"
+  ],
+  "cause": "ACCIDENT",
+  "effect": "NO_SERVICE",
+  "title": "Line 2 Bloor-Danforth: Trains are not stopping at Broadview station due to a TFS investigation. Thank you for your patience.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798452606,
+  "last_seen": 1798452606
+ },
+ {
+  "id": "83219",
+  "start": 1798448960,
+  "end": 0,
+  "routes": [
+   "300"
+  ],
+  "stops": [
+   "15528",
+   "482",
+   "870",
+   "876",
+   "880",
+   "895",
+   "904",
+   "907"
+  ],
+  "cause": "ACCIDENT",
+  "effect": "DETOUR",
+  "title": "300 Bloor-Danforth: Detour eastbound via Parliament St, Gerrard St E, Jones Ave and Danforth Ave due to a Toronto fire investigation.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798452606,
+  "last_seen": 1798452606
+ },
+ {
+  "id": "83218",
+  "start": 1798448893,
+  "end": 0,
+  "routes": [
+   "300"
+  ],
+  "stops": [
+   "476",
+   "483",
+   "871",
+   "877",
+   "881",
+   "896",
+   "905",
+   "908",
+   "918"
+  ],
+  "cause": "ACCIDENT",
+  "effect": "DETOUR",
+  "title": "300 Bloor-Danforth: Detour westbound via Jones Ave, Gerrard St E, Parliament St and Bloor St E due to a Toronto fire investigation.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798452606,
+  "last_seen": 1798452606
+ },
+ {
+  "id": "83217",
+  "start": 1798446484,
+  "end": 0,
+  "routes": [
+   "504"
+  ],
+  "stops": [
+   "15246",
+   "15351",
+   "15460",
+   "15462",
+   "16692",
+   "16948",
+   "3032",
+   "3038",
+   "3039",
+   "4140",
+   "4141",
+   "4142",
+   "4143",
+   "4144",
+   "4148",
+   "4149",
+   "6603",
+   "6604"
+  ],
+  "cause": "ACCIDENT",
+  "effect": "NO_SERVICE",
+  "title": "504 King: No service between King St East at Parliament St and Queen St East at Broadview Ave due to a Toronto fire investigation.",
+  "text": "Streetcars are not entering Broadview Station due to a TFS investigation.",
+  "url": "",
+  "first_seen": 1798452606,
+  "last_seen": 1798452606
+ },
+ {
+  "id": "83215",
+  "start": 1798446221,
+  "end": 0,
+  "routes": [
+   "505"
+  ],
+  "stops": [
+   "14639",
+   "15872",
+   "15873",
+   "1756",
+   "1757",
+   "1758",
+   "1759",
+   "1760",
+   "1761",
+   "1762",
+   "1763",
+   "1766",
+   "1767",
+   "1768",
+   "1769",
+   "2115",
+   "2124",
+   "2125",
+   "2126",
+   "2127",
+   "3371",
+   "9317",
+   "9318"
+  ],
+  "cause": "ACCIDENT",
+  "effect": "NO_SERVICE",
+  "title": "505 Dundas: No service between Dundas St East at Parliament St and Broadview Station due to a Toronto fire investigation.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798452606,
+  "last_seen": 1798452606
+ },
+ {
+  "id": "83212",
+  "start": 1798438928,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "15658",
+   "15659",
+   "16323",
+   "16324"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Finch West: Escalator 1 out of service between street and concourse due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798452606,
+  "last_seen": 1798452606
+ }
+]
