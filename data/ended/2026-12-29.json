@@ -1,0 +1,53 @@
+[
+ {
+  "id": "83273",
+  "start": 1798541137,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "16202",
+   "16203"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Keelesdale: Escalator 2 out of service between platform and concourse due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798544566,
+  "last_seen": 1798544566
+ },
+ {
+  "id": "83272",
+  "start": 1798539399,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "16204",
+   "16205"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Fairbank: Escalator 6 out of service between below grade level and grade (main entrance) due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798544566,
+  "last_seen": 1798544566
+ },
+ {
+  "id": "83271",
+  "start": 1798538911,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "16067",
+   "16068"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Mount Dennis: Escalator 6 out of service between Kodak lower level and bus terminal due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798544566,
+  "last_seen": 1798544566
+ }
+]
