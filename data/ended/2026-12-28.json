@@ -179,5 +179,114 @@
   "url": "",
   "first_seen": 1798490993,
   "last_seen": 1798490993
+ },
+ {
+  "id": "83256",
+  "start": 1798508459,
+  "end": 0,
+  "routes": [
+   "52"
+  ],
+  "stops": [
+   "10260",
+   "14061",
+   "15014",
+   "15015",
+   "15016",
+   "16251",
+   "4750",
+   "4755",
+   "4756",
+   "4757",
+   "4761",
+   "4762",
+   "4768",
+   "5755",
+   "5756",
+   "5758",
+   "5759",
+   "5760",
+   "5761",
+   "5762",
+   "5763",
+   "5764",
+   "6154",
+   "9320"
+  ],
+  "cause": "ACCIDENT",
+  "effect": "DETOUR",
+  "title": "52 Lawrence West: Detour via Derry Rd E, Hull and Airport Rd due to a collision.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798515028,
+  "last_seen": 1798515028
+ },
+ {
+  "id": "83244",
+  "start": 1798491231,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13751",
+   "13752"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Castle Frank: Escalator 5D3E out of service from concourse to Castle Frank Rd entrance due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798515028,
+  "last_seen": 1798515028
+ },
+ {
+  "id": "83241",
+  "start": 1798489116,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13813",
+   "13814"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "King: Escalator 8Y8E out of service from Scotia Plaza entrance to Yonge and King west entrance, northwest Corner while we perform maintenance.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798490993,
+  "last_seen": 1798515028
+ },
+ {
+  "id": "83235",
+  "start": 1798474608,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13781",
+   "13782"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Royal York: Escalator 14B6E out of service from Line 2 Kennedy platform to east concourse due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798490993,
+  "last_seen": 1798515028
+ },
+ {
+  "id": "83225",
+  "start": 1798454930,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "16212",
+   "16213"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Mount Pleasant: Escalator 1 out of service between platform and lower concourse due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798490993,
+  "last_seen": 1798515028
  }
 ]
