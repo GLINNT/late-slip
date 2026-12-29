@@ -162,5 +162,22 @@
   "url": "",
   "first_seen": 1798452606,
   "last_seen": 1798452606
+ },
+ {
+  "id": "83242",
+  "start": 1798490259,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13761",
+   "13762"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Christie: Elevator 4B1L out of service between Christie Street entrance, concourse and Line 2 Kipling (westbound) platform while we perform maintenance.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798490993,
+  "last_seen": 1798490993
  }
 ]
