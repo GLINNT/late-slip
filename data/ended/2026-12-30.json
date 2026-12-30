@@ -149,5 +149,60 @@
   "url": "",
   "first_seen": 1798616434,
   "last_seen": 1798616434
+ },
+ {
+  "id": "113",
+  "start": 1798777800,
+  "end": 1798786800,
+  "routes": [
+   "19"
+  ],
+  "stops": [],
+  "cause": "",
+  "effect": "MODIFIED_SERVICE",
+  "title": "19 Bay – Temporary route change due to New Years Eve 2026-2027 events",
+  "text": "19 Bay buses will turn back north via east on King Street West, south on Yonge Street, west on Wellington Street West and north on Bay Street, to regular route. \n \nStops not served: southbound Bay Street between King and Wellington streets west, Bay Street between Wellington and Front streets west, Front Street West, Yonge Street between Front and Wellington streets west.",
+  "url": "https://www.ttc.ca/service-advisories/Service-Changes/19-Temporary-route-change-due-to-New-Years-Eve-2026-2027-events",
+  "first_seen": 1798645040,
+  "last_seen": 1798645040
+ },
+ {
+  "id": "115",
+  "start": 1798772400,
+  "end": 1798777800,
+  "routes": [
+   "114"
+  ],
+  "stops": [],
+  "cause": "",
+  "effect": "MODIFIED_SERVICE",
+  "title": "114 Queens Quay East – Temporary route change due to New Years Eve 2026-2027 events",
+  "text": "114 Queens Quay East buses will divert via north on Yonge Street, west on Wellington Street West, south on Bay Street, east on Front Street West/East, south on Lower Sherbourne Street and east on Queens Quay East, to regular route. \n \nStops not served: Bay Street between Front Street West and Queens Quay West, Queens Quay West between Bay and Yonge streets, eastbound Queens Quay East between Yonge Street and Lower Sherbourne Street.",
+  "url": "https://www.ttc.ca/service-advisories/Service-Changes/114-Temporary-route-change-due-to-New-Years-Eve-2026-2027-events",
+  "first_seen": 1798645040,
+  "last_seen": 1798645040
+ },
+ {
+  "id": "83334",
+  "start": 1798627814,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13755",
+   "13756",
+   "13859",
+   "13860",
+   "13861",
+   "13862",
+   "13863",
+   "13864"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Bloor-Yonge: Escalator 3D6E out of service from Line 2 platform to Line 1 Finch platform due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798645040,
+  "last_seen": 1798645040
  }
 ]
