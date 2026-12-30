@@ -157,5 +157,22 @@
   "url": "",
   "first_seen": 1798395755,
   "last_seen": 1798452606
+ },
+ {
+  "id": "83185",
+  "start": 1798406221,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "15656",
+   "15657"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Pioneer Village: Escalator 13S3E out of service from Line 1 platform to north concourse due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798410910,
+  "last_seen": 1798571608
  }
 ]

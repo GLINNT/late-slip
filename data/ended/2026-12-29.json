@@ -49,5 +49,39 @@
   "url": "",
   "first_seen": 1798544566,
   "last_seen": 1798544566
+ },
+ {
+  "id": "83274",
+  "start": 1798541168,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13793",
+   "13794"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Lawrence: Escalator 19Y2E out of service from Yonge St east side entrance to south concourse due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798544566,
+  "last_seen": 1798571608
+ },
+ {
+  "id": "83264",
+  "start": 1798523709,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13813",
+   "13814"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "King: Escalator 8Y7E out of service from Scotia Plaza entrance to north concourse while we perform maintenance.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798544566,
+  "last_seen": 1798571608
  }
 ]
