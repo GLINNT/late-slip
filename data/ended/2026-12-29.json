@@ -83,5 +83,58 @@
   "url": "",
   "first_seen": 1798544566,
   "last_seen": 1798571608
+ },
+ {
+  "id": "83298",
+  "start": 1798573620,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13809",
+   "13810"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "TMU: Escalator 10Y3E out of service from underpass to Line 1 Vaughan via Union platform due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798591670,
+  "last_seen": 1798591670
+ },
+ {
+  "id": "83296",
+  "start": 1798566014,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "15658",
+   "15659",
+   "16323",
+   "16324"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Finch West: Escalator 11S3E out of service from concourse to Line 1 platform while we perform maintenance.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798571608,
+  "last_seen": 1798591670
+ },
+ {
+  "id": "83265",
+  "start": 1798523740,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13813",
+   "13814"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "King: Escalator 8Y8E out of service from Scotia Plaza entrance to Yonge and King west entrance, northwest Corner while we perform maintenance.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798544566,
+  "last_seen": 1798591670
  }
 ]
