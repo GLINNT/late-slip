@@ -136,5 +136,41 @@
   "url": "",
   "first_seen": 1798544566,
   "last_seen": 1798591670
+ },
+ {
+  "id": "83304",
+  "start": 1798588307,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13831",
+   "13832",
+   "16069",
+   "16070"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Cedarvale: Elevator ELV02-B out of service between Line 5 platform, Line 1 northbound platform/east concourse, and upper concourse due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798591670,
+  "last_seen": 1798616434
+ },
+ {
+  "id": "83301",
+  "start": 1798596000,
+  "end": 1798626600,
+  "routes": [],
+  "stops": [
+   "16208",
+   "16209"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Forest Hill: Elevator ELV02-B out of service between Eglinton Avenue north east side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 30, 2026.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798591670,
+  "last_seen": 1798616434
  }
 ]
