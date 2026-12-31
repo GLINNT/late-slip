@@ -1,0 +1,39 @@
+[
+ {
+  "id": "83375",
+  "start": 1798697948,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13809",
+   "13810"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "TMU: Escalator 10Y1E out of service from underpass to Line 1 Finch platform while we perform maintenance.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798708506,
+  "last_seen": 1798708506
+ },
+ {
+  "id": "83367",
+  "start": 1798689194,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13851",
+   "13852",
+   "13853",
+   "13854",
+   "14816"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Spadina: Escalator 2B2E out of service from Line 2 Kennedy platform to south concourse while we perform maintenance.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798708506,
+  "last_seen": 1798708506
+ }
+]

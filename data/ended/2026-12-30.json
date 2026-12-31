@@ -501,5 +501,41 @@
   "url": "",
   "first_seen": 1798682327,
   "last_seen": 1798682327
+ },
+ {
+  "id": "83353",
+  "start": 1798682400,
+  "end": 1798713000,
+  "routes": [],
+  "stops": [
+   "16208",
+   "16209"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Forest Hill: Elevator ELV02-B out of service between Eglinton Avenue north east side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 31, 2026.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798682327,
+  "last_seen": 1798708506
+ },
+ {
+  "id": "83344",
+  "start": 1798649836,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13825",
+   "13826",
+   "16218",
+   "16219"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Museum: Elevator 2Y1L out of service between Queen's Park west side entrance and Concourse\n due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798666878,
+  "last_seen": 1798708506
  }
 ]
