@@ -203,5 +203,24 @@
   "url": "",
   "first_seen": 1798298402,
   "last_seen": 1798571608
+ },
+ {
+  "id": "200",
+  "start": 1795410000,
+  "end": 1798777800,
+  "routes": [
+   "304",
+   "503",
+   "504",
+   "508"
+  ],
+  "stops": [],
+  "cause": "",
+  "effect": "MODIFIED_SERVICE",
+  "title": "– Route change, due to construction",
+  "text": "504/304 King streetcar service will be adjusted in all time periods as the City's watermain construction on King Street West, between Close Avenue and Dufferin Street, begins. With this change, 504/304 King streetcars will divert via Queen Street West between Roncesvalles Avenue and Shaw Street. \n \nAs of November 1, 504/304 King streetcar service has been operating as a single branch between Dundas West Station and Broadview Station.\n \n504C/304C King replacement bus service is operating between Sunnyside Loop (Roncesvalles Avenue) and Distillery Loop (Front Street East and Cherry Street) in all time periods.\n \n503 Kingston Rd replacement bus service has also been extended to Dufferin Gate Loop in all time periods for the duration of this construction.",
+  "url": "https://www.ttc.ca/service-advisories/Service-Changes/503-504-304-508-Route-changes",
+  "first_seen": 1798298402,
+  "last_seen": 1798774452
  }
 ]

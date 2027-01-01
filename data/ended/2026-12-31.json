@@ -303,5 +303,108 @@
   "url": "",
   "first_seen": 1798757228,
   "last_seen": 1798757228
+ },
+ {
+  "id": "117",
+  "start": 1799060400,
+  "end": 1799733600,
+  "routes": [
+   "154",
+   "54",
+   "954"
+  ],
+  "stops": [],
+  "cause": "",
+  "effect": "MODIFIED_SERVICE",
+  "title": "– Temporary route change due to Lawrence East Station Bus Bay – Rehabilitation",
+  "text": "154 Curran Hall buses will divert both ways from Kennedy Station via Eglinton Avenue East, Kennedy Road, and Lawrence Avenue East (bypassing Lawrence East (Scarborough Busway)) to regular route. \n \nStops not served: Scarborough Busway. \n \n\n \n54A/54B Lawrence East, 954 Lawrence East Express buses will bypass the Lawrence East (Scarborough Busway). \n \nStops not served: Lawrence East (Scarborough Busway)",
+  "url": "https://www.ttc.ca/service-advisories/Service-Changes/54-154-954-Temporary-route-change-due-to-Lawrence-East-Station-Bus-Bay-Rehabilitation",
+  "first_seen": 1798737678,
+  "last_seen": 1798774452
+ },
+ {
+  "id": "83438",
+  "start": 1798773718,
+  "end": 0,
+  "routes": [
+   "501"
+  ],
+  "stops": [
+   "15340",
+   "3084",
+   "3087",
+   "3088",
+   "6829",
+   "6841",
+   "6853",
+   "6858",
+   "6859"
+  ],
+  "cause": "OTHER_CAUSE",
+  "effect": "SIGNIFICANT_DELAYS",
+  "title": "501 Queen: Delays between Queen St West at University Ave - Osgoode Station and Queen St West at Spadina Ave due to traffic congestion.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798774452,
+  "last_seen": 1798774452
+ },
+ {
+  "id": "83430",
+  "start": 1798764002,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13755",
+   "13756",
+   "13859",
+   "13860",
+   "13861",
+   "13862",
+   "13863",
+   "13864"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Bloor-Yonge: Escalator 3D4E out of service from Line 2 platform to Line 1 Vaughan via Union platform due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798774452,
+  "last_seen": 1798774452
+ },
+ {
+  "id": "83425",
+  "start": 1798754192,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "15656",
+   "15657"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Pioneer Village: Escalator 13S8E out of service from upper south concourse to lower south concourse due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798757228,
+  "last_seen": 1798774452
+ },
+ {
+  "id": "83409",
+  "start": 1798741926,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "14111",
+   "14944",
+   "16315",
+   "16316"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Finch: Escalator 22Y9E out of service from bus concourse to bus platform while we perform maintenance.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798757228,
+  "last_seen": 1798774452
  }
 ]
