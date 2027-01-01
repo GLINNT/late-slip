@@ -284,5 +284,24 @@
   "url": "",
   "first_seen": 1798708506,
   "last_seen": 1798737678
+ },
+ {
+  "id": "83421",
+  "start": 1798751988,
+  "end": 0,
+  "routes": [
+   "114"
+  ],
+  "stops": [
+   "15087",
+   "15320"
+  ],
+  "cause": "ACCIDENT",
+  "effect": "DETOUR",
+  "title": "114 Queens Quay East: Detour eastbound via Yonge St, Lakeshore Blvd E and Lower Jarvis St due to a blocked road.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798757228,
+  "last_seen": 1798757228
  }
 ]
