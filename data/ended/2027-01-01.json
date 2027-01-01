@@ -1,0 +1,56 @@
+[
+ {
+  "id": "83450",
+  "start": 1798792030,
+  "end": 0,
+  "routes": [
+   "300"
+  ],
+  "stops": [
+   "476",
+   "871",
+   "908"
+  ],
+  "cause": "ACCIDENT",
+  "effect": "DETOUR",
+  "title": "300 Bloor-Danforth: Detour westbound via Ellerbeck St, Pretoria Ave, Broadbent Ave and Bloor St W due to a watermain break.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798804347,
+  "last_seen": 1798804347
+ },
+ {
+  "id": "83447",
+  "start": 1798786469,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13827",
+   "13828"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Dupont: Escalator 2S6E out of service from Dupont St south side entrance to concourse due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798804347,
+  "last_seen": 1798804347
+ },
+ {
+  "id": "83445",
+  "start": 1798786021,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13813",
+   "13814"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "King: Escalator 8Y4E out of service from Line 1 Vaughan via Union platform to north concourse due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798804347,
+  "last_seen": 1798804347
+ }
+]
