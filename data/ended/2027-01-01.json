@@ -130,5 +130,87 @@
   "url": "",
   "first_seen": 1798831952,
   "last_seen": 1798831952
+ },
+ {
+  "id": "83467",
+  "start": 1798851051,
+  "end": 0,
+  "routes": [
+   "510"
+  ],
+  "stops": [
+   "10777",
+   "12085",
+   "7346",
+   "7353"
+  ],
+  "cause": "ACCIDENT",
+  "effect": "DETOUR",
+  "title": "510 Spadina: Detour northbound via Queens Quay W, Bathurst St and King St W due to a blocked track.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798851364,
+  "last_seen": 1798851364
+ },
+ {
+  "id": "83462",
+  "start": 1798843386,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13755",
+   "13756",
+   "13859",
+   "13860",
+   "13861",
+   "13862",
+   "13863",
+   "13864"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Bloor-Yonge: Escalator 3D4E out of service from Line 2 platform to Line 1 Vaughan via Union platform while we perform maintenance.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798851364,
+  "last_seen": 1798851364
+ },
+ {
+  "id": "83458",
+  "start": 1798830435,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13795",
+   "13796",
+   "16073",
+   "16074"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Eglinton: Escalator 18Y1E out of service from concourse to Eglinton Ave south side entrance due to an investigation.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798831952,
+  "last_seen": 1798851364
+ },
+ {
+  "id": "83457",
+  "start": 1798820069,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "14111",
+   "14944",
+   "16315",
+   "16316"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Finch: Escalator 22Y3E out of service from Fares concourse to Line 1 platform while we perform maintenance.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798831952,
+  "last_seen": 1798851364
  }
 ]
