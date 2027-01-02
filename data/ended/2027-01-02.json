@@ -16,5 +16,47 @@
   "url": "",
   "first_seen": 1798875404,
   "last_seen": 1798875404
+ },
+ {
+  "id": "83499",
+  "start": 1798899002,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13825",
+   "13826",
+   "16218",
+   "16219"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Museum: Elevator 2Y1L out of service between Queen's Park west side entrance and Concourse\n while we perform maintenance.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798901404,
+  "last_seen": 1798901404
+ },
+ {
+  "id": "83478",
+  "start": 1798865267,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13755",
+   "13756",
+   "13859",
+   "13860",
+   "13861",
+   "13862",
+   "13863",
+   "13864"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Bloor-Yonge: Escalator 3D4E out of service from Line 2 platform to Line 1 Vaughan via Union platform due to an investigation.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798875404,
+  "last_seen": 1798901404
  }
 ]

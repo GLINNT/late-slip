@@ -212,5 +212,22 @@
   "url": "",
   "first_seen": 1798831952,
   "last_seen": 1798851364
+ },
+ {
+  "id": "83465",
+  "start": 1798846930,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13837",
+   "13838"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Yorkdale: Escalator 7S3E out of service from Yorkdale Service Rd entrance to Line 1 Centre platform while we perform maintenance.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798851364,
+  "last_seen": 1798901404
  }
 ]
