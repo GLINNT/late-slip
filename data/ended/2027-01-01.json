@@ -52,5 +52,83 @@
   "url": "",
   "first_seen": 1798804347,
   "last_seen": 1798804347
+ },
+ {
+  "id": "83460",
+  "start": 1798830952,
+  "end": 0,
+  "routes": [
+   "79"
+  ],
+  "stops": [
+   "6418",
+   "7069"
+  ],
+  "cause": "POLICE_ACTIVITY",
+  "effect": "DETOUR",
+  "title": "79 Scarlett Rd: Detour southbound via Castleton Ave and St Clair Ave W due to police activity.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798831952,
+  "last_seen": 1798831952
+ },
+ {
+  "id": "83459",
+  "start": 1798830889,
+  "end": 0,
+  "routes": [
+   "71"
+  ],
+  "stops": [
+   "6418",
+   "7069"
+  ],
+  "cause": "POLICE_ACTIVITY",
+  "effect": "DETOUR",
+  "title": "71 Runnymede: Detour southbound via Castleton Ave and St Clair Ave W due to police activity.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798831952,
+  "last_seen": 1798831952
+ },
+ {
+  "id": "83455",
+  "start": 1798809468,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13813",
+   "13814"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "King: Escalator 8Y8E out of service from Scotia Plaza entrance to Yonge and King west entrance, northwest Corner due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798831952,
+  "last_seen": 1798831952
+ },
+ {
+  "id": "83454",
+  "start": 1798809432,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "13755",
+   "13756",
+   "13859",
+   "13860",
+   "13861",
+   "13862",
+   "13863",
+   "13864"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Bloor-Yonge: Escalator 3D7E out of service from west concourse to Yonge St east side entrance due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798831952,
+  "last_seen": 1798831952
  }
 ]

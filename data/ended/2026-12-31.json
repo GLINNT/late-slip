@@ -406,5 +406,22 @@
   "url": "",
   "first_seen": 1798757228,
   "last_seen": 1798774452
+ },
+ {
+  "id": "83433",
+  "start": 1798768512,
+  "end": 0,
+  "routes": [],
+  "stops": [
+   "15660",
+   "15661"
+  ],
+  "cause": "",
+  "effect": "ACCESSIBILITY_ISSUE",
+  "title": "Highway 407: Escalator 14S2E out of service from concourse to Line 1 platform due to a technical problem.",
+  "text": "",
+  "url": "",
+  "first_seen": 1798774452,
+  "last_seen": 1798831952
  }
 ]
