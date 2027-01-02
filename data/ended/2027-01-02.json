@@ -1,0 +1,20 @@
+[
+ {
+  "id": "83481",
+  "start": 1798874325,
+  "end": 0,
+  "routes": [
+   "300"
+  ],
+  "stops": [
+   "871"
+  ],
+  "cause": "ACCIDENT",
+  "effect": "DETOUR",
+  "title": "300 Bloor-Danforth: Detour westbound via Ellerbeck St, Erindale Ave and Broadview Ave due to a blocked road.",
+  "text": "TPS Blocking Roadway.",
+  "url": "",
+  "first_seen": 1798875404,
+  "last_seen": 1798875404
+ }
+]
